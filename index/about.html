@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Learn how OneHRM helps Malaysian teams manage people and payroll with confidence." />
+  <title>About OneHRM</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .about-page {
+      background: #fbf9fc;
+      color: var(--ink)
+    }
+
+    .about-hero {
+      padding: 108px 32px 86px;
+      text-align: center;
+      background: linear-gradient(135deg, #fff 0%, #f5eafa 100%)
+    }
+
+    .about-hero .eyebrow,
+    .about-hero h1,
+    .about-hero>p {
+      max-width: 760px;
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    .about-hero h1 {
+      font-size: 56px;
+      letter-spacing: -2.8px;
+      margin-top: 17px
+    }
+
+    .about-hero>p:last-child {
+      font-size: 18px;
+      line-height: 1.7;
+      color: var(--muted);
+      margin-top: 20px
+    }
+
+    .about-section {
+      max-width: 1120px;
+      margin: auto;
+      padding: 100px 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 84px;
+      align-items: center
+    }
+
+    .about-section.reverse {
+      direction: rtl
+    }
+
+    .about-section.reverse>* {
+      direction: ltr
+    }
+
+    .about-section h2 {
+      font-size: 43px;
+      letter-spacing: -2px;
+      margin: 15px 0
+    }
+
+    .about-section .lead {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+      margin: 0 0 22px
+    }
+
+    .about-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 14px
+    }
+
+    .about-list li {
+      position: relative;
+      padding-left: 28px;
+      color: #4c4054;
+      font-size: 15px;
+      line-height: 1.55
+    }
+
+    .about-list li:before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--purple);
+      font-weight: 700
+    }
+
+    .about-visual {
+      min-height: 410px;
+      padding: 42px;
+      border: 1px solid #eadfeb;
+      border-radius: 22px;
+      background: linear-gradient(145deg, #f8eefa, #fff 58%);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end
+    }
+
+    .about-visual:before,
+    .about-visual:after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      background: #d9a9e8;
+      filter: blur(4px);
+      opacity: .55
+    }
+
+    .about-visual:before {
+      width: 245px;
+      height: 245px;
+      right: -65px;
+      top: -65px
+    }
+
+    .about-visual:after {
+      width: 185px;
+      height: 185px;
+      left: -70px;
+      bottom: -75px
+    }
+
+    .about-card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      padding: 30px;
+      background: #fff;
+      border: 1px solid #e8dfea;
+      border-radius: 15px;
+      box-shadow: 0 22px 45px #4b205b18
+    }
+
+    .about-card small {
+      display: block;
+      color: #958b9b;
+      font-size: 11px;
+      letter-spacing: 1.2px;
+      font-weight: 700
+    }
+
+    .about-card strong {
+      display: block;
+      margin-top: 13px;
+      font-size: 28px;
+      color: var(--deep)
+    }
+
+    .about-card p {
+      margin: 11px 0 0;
+      color: var(--muted);
+      line-height: 1.55
+    }
+
+    .about-card .metric {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px
+    }
+
+    .about-card .metric span {
+      flex: 1;
+      border-top: 1px solid var(--line);
+      padding-top: 13px;
+      color: var(--purple);
+      font-weight: 700
+    }
+
+    .about-contact {
+      padding: 88px 32px;
+      background: #4a2058;
+      color: #fff;
+      text-align: center
+    }
+
+    .about-contact h2 {
+      font-size: 43px;
+      color: #fff;
+      margin: 15px 0
+    }
+
+    .about-contact>p {
+      max-width: 610px;
+      margin: 0 auto;
+      color: #f5e9f8;
+      line-height: 1.65
+    }
+
+    .contact-details {
+      max-width: 900px;
+      margin: 42px auto 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      text-align: left
+    }
+
+    .contact-details div {
+      padding: 24px;
+      background: #fff1;
+      border: 1px solid #ffffff30;
+      border-radius: 12px
+    }
+
+    .contact-details small {
+      display: block;
+      color: #e6c9ec;
+      letter-spacing: 1px;
+      font-weight: 700
+    }
+
+    .contact-details a,
+    .contact-details span {
+      display: block;
+      margin-top: 9px;
+      color: #fff;
+      line-height: 1.5;
+      text-decoration: none
+    }
+
+    .contact-details a:hover {
+      color: #f0b8ff
+    }
+
+    @media(max-width:800px) {
+      .about-hero {
+        padding: 78px 24px 62px
+      }
+
+      .about-hero h1 {
+        font-size: 42px
+      }
+
+      .about-hero>p:last-child {
+        font-size: 16px
+      }
+
+      .about-section,
+      .about-section.reverse {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        padding: 72px 24px;
+        direction: ltr
+      }
+
+      .about-section h2,
+      .about-contact h2 {
+        font-size: 36px
+      }
+
+      .about-visual {
+        min-height: 300px;
+        padding: 24px
+      }
+
+      .contact-details {
+        grid-template-columns: 1fr
+      }
+
+      .about-contact {
+        padding: 68px 24px
+      }
+    }
+  </style>
+</head>
+
+<body class="about-page">
+  <header class="site-header">
+    <a class="logo" href="home.html" aria-label="OneHRM home"><svg class="logo-mark" viewBox="0 0 72 90"
+        aria-hidden="true">
+        <path d="M36 4C18 4 5 17.5 5 34.5 5 59 36 79 36 79s31-20 31-44.5C67 17.5 54 4 36 4Z" fill="none"
+          stroke="currentColor" stroke-width="7" />
+        <path d="M13 40h8m30 0h8M36 12v7m0 44v8M36 27v17h13" fill="none" stroke="currentColor" stroke-linecap="round"
+          stroke-linejoin="round" stroke-width="7" />
+      </svg><span>OneHRM</span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="packages.html">Packages</a><a href="about.html"
+        aria-current="page">About us</a></nav>
+  </header>
+
+  <main>
+    <section class="about-hero">
+      <p class="eyebrow"><span></span> ABOUT ONEHRM</p>
+      <h1>People and payroll,<br /><em>made simpler.</em></h1>
+      <p>OneHRM brings the employee lifecycle and payroll process into one practical, compliant workspace for growing
+        Malaysian teams.</p>
+    </section>
+
+    <section class="about-section">
+      <div>
+        <p class="eyebrow"><span></span> EMPLOYEE MANAGEMENT</p>
+        <h2>Manage every people moment with <em>confidence.</em></h2>
+        <p class="lead">Give HR teams a clear, connected way to run everyday work—from welcoming a new hire to
+          supporting their next step.</p>
+        <ul class="about-list">
+          <li>Guide recruitment, onboarding, day-to-day HR, and offboarding in one place.</li>
+          <li>Track attendance through both the web portal and mobile app.</li>
+          <li>Strengthen supervision, feedback, and employee engagement.</li>
+          <li>Keep policies and employment requirements visible and current.</li>
+          <li>Manage EPF, statutory allowances, benefits, and other approved contributions transparently.</li>
+        </ul>
+      </div>
+      <div class="about-visual" aria-hidden="true">
+        <div class="about-card"><small>ONE CONNECTED WORKSPACE</small><strong>Every employee touchpoint, in
+            view.</strong>
+          <p>Clear records, attendance, leave, and approvals help your team spend less time chasing information.</p>
+          <div class="metric"><span>Core HR</span><span>Attendance</span><span>Leave</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section reverse">
+      <div>
+        <p class="eyebrow"><span></span> PAYROLL MANAGEMENT</p>
+        <h2>Accurate payroll, every <em>pay cycle.</em></h2>
+        <p class="lead">OneHRM streamlines payroll calculations and helps your team stay aligned with local
+          requirements, so every pay run feels controlled and dependable.</p>
+        <ul class="about-list">
+          <li>Run payroll through an intuitive, secure workflow.</li>
+          <li>Calculate salaries, allowances, bonuses, deductions, leave, and overtime precisely.</li>
+          <li>Support Malaysian payroll requirements including EIS, EPF, HRDF, SOCSO, LHDN income tax, and Zakat
+            deductions.</li>
+          <li>Create payslips and payroll-summary reports for clear analysis and record keeping.</li>
+        </ul>
+      </div>
+      <div class="about-visual" aria-hidden="true">
+        <div class="about-card"><small>PAYROLL AT A GLANCE</small><strong>From calculations to clear reporting.</strong>
+          <p>Built-in payroll data and reporting give HR and finance teams a shared, reliable picture.</p>
+          <div class="metric"><span>Payroll</span><span>Reports</span><span>Compliance</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-contact">
+      <p class="eyebrow"><span></span> LET’S TALK</p>
+      <h2>Ready to make HR feel <em>easier?</em></h2>
+      <p>Talk with our team about the right OneHRM setup for your organisation.</p>
+      <div class="contact-details">
+        <div><small>EMAIL</small><a href="mailto:softfac@tfp.com.my">softfac@tfp.com.my</a></div>
+        <div><small>PHONE</small><a href="tel:+60380600088">603 80600088</a></div>
+        <div><small>LOCATION</small><span>Wisma LMS, Kuala Lumpur, Malaysia</span></div>
+      </div>
+    </section>
+    <section class="faq" id="faq">
+      <div>
+        <p class="eyebrow"><span></span> FREQUENTLY ASKED QUESTIONS</p>
+        <h2>Answers for your<br /><em>next move.</em></h2>
+        <p>Explore quick answers about adopting OneHRM. Need something more specific? Our team is here to help.</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>How can OneHRM help SMEs?<span>+</span></summary>
+          <p>OneHRM is an all-in-one cloud platform for payroll, time off, attendance, claims, leave and training
+            management. It is flexible, scalable, easy to use, and integrates with productivity tools such as Slack,
+            Microsoft Teams and Google Calendar.</p>
+        </details>
+        <details>
+          <summary>What company size is OneHRM suitable for?<span>+</span></summary>
+          <p>OneHRM is suited to organisations with around 30–500 employees. Its flexible configuration can also support
+            organisations with more than 1,000 employees.</p>
+        </details>
+        <details>
+          <summary>Can we switch from another HR system to OneHRM?<span>+</span></summary>
+          <p>Yes. Depending on company size, onboarding typically takes two to four weeks. Our team guides your
+            employee-profile setup, time off, payroll, expenses and workflow migration, with user guides and training
+            included.</p>
+        </details>
+        <details>
+          <summary>Can we subscribe to OneHRM modules separately?<span>+</span></summary>
+          <p>Yes. Module-based packages are available, with pricing based on the modules you select. The core platform
+            starts from USD 3 per employee per month.</p>
+        </details>
+        <details>
+          <summary>What support is available if we encounter an issue?<span>+</span></summary>
+          <p>You can log an incident through OneHRM Support Tickets and our team will contact you by email. Most
+            enquiries receive a response within the same business day.</p>
+        </details>
+        <details>
+          <summary>How does OneHRM keep data secure?<span>+</span></summary>
+          <p>OneHRM follows data-security best practices, including AES-256 encryption for data transmission, secure ISO
+            27001-certified data centres, and end-to-end encryption to protect employee information.</p>
+        </details>
+        <details>
+          <summary>Is OneHRM LHDN compliant?<span>+</span></summary>
+          <p>Yes. OneHRM supports Malaysian payroll requirements and LHDN compliance.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="logo" href="home.html" aria-label="OneHRM home"><svg class="logo-mark" viewBox="0 0 72 90" aria-hidden="true"><path d="M36 4C18 4 5 17.5 5 34.5 5 59 36 79 36 79s31-20 31-44.5C67 17.5 54 4 36 4Z" fill="none" stroke="currentColor" stroke-width="7"/><path d="M13 40h8m30 0h8M36 12v7m0 44v8M36 27v17h13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/></svg><span>OneHRM</span></a>
+        <p>A complete HR and payroll solution designed to enhance efficiency and compliance. With robust reporting, Malaysian tax compliance, and geo-fencing for attendance, OneHRM modernizes workforce management.</p>
+        <div class="social-links"><a href="#facebook" aria-label="Facebook">f</a><a href="#instagram" aria-label="Instagram">◎</a><a href="#youtube" aria-label="YouTube">▷</a></div>
+      </div>
+      <div class="footer-links"><h3>Platform</h3><a href="../privacy-policy.html">Privacy and Policy</a><a href="../term-conditions.html">Terms and Condition</a><a href="../refund-policy.html">Refund Policy</a><a href="../delete-policy.html">Delete Policy</a></div>
+      <div class="footer-contact"><h3>Contact Info</h3><p><i>⌖</i><span>Wisma LMS No.6 Jalan Abd. Rehman Idris, Off Jalan Raja Muda Abdul Aziz, 50300 Kuala Lumpur, Wilayah Persekutuan, Malaysia.</span></p><p><i>⌕</i><a href="tel:+60380600088">603 80600088</a></p><p><i>✉</i><a href="mailto:softfac@tfp.com.my">softfac@tfp.com.my</a></p></div>
+    </div>
+    <p class="copyright">© 2026 OneHRM</p>
+  </footer>
+</body>
+
+</html>
